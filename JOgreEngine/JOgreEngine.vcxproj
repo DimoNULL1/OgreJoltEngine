@@ -124,7 +124,7 @@
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;JPH_OBJECT_STREAM;JPH_FLOATING_POINT_EXCEPTIONS_ENABLED;JPH_OBJECT_LAYER_BITS=16;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>C:\Users\DimoNULL\source\repos\JOgreEngine\include;C:\Users\DimoNULL\Desktop\onsdk\include\OGRE-Next\Hlms\Unlit;C:\Users\DimoNULL\Desktop\onsdk\include\OGRE-Next\Hlms\Pbs;C:\Users\DimoNULL\Desktop\onsdk\include\OGRE-Next\Hlms\Common;C:\Users\DimoNULL\Desktop\onsdk\include\OGRE-Next;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)include;$(SolutionDir)onsdk\include\OGRE-Next\Hlms\Unlit;$(SolutionDir)onsdk\include\OGRE-Next\Hlms\Pbs;$(SolutionDir)onsdk\include\OGRE-Next\Hlms\Common;$(SolutionDir)onsdk\include\OGRE-Next;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
       <FloatingPointModel>Fast</FloatingPointModel>
       <FloatingPointExceptions>false</FloatingPointExceptions>
@@ -133,7 +133,7 @@
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalLibraryDirectories>C:\Users\DimoNULL\Desktop\onsdk\lib\Release\opt;C:\Users\DimoNULL\Desktop\onsdk\lib\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>$(SolutionDir)onsdk\lib\Release\opt;$(SolutionDir)onsdk\lib\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>OgreNextMain.lib;OgreNextHlmsPbs.lib;OgreNextHlmsUnlit.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>

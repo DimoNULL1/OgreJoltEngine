@@ -276,7 +276,7 @@ public:
         sceneMgr->setShadowFarDistance(250.0f);
         Ogre::HlmsPbs* hlmsPbs = static_cast<Ogre::HlmsPbs*>(hlmsManager->getHlms(Ogre::HLMS_PBS));
         if (hlmsPbs) {
-            hlmsPbs->setShadowSettings(Ogre::HlmsPbs::ExponentialShadowMaps);
+            hlmsPbs->setShadowSettings(Ogre::HlmsPbs::PCF_6x6);
 
             Ogre::ColourValue skyColor(0.03f, 0.04f, 0.05f, 1.0f);
             Ogre::ColourValue groundColor(0.005f, 0.005f, 0.005f, 1.0f);
