@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="JOgreEngine/JOgreEngine.vcxproj" Id="292d50ae-23e9-4be3-aa31-0025edb130ad" />
+</Solution>
